@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Process Mission
+# SPDX-License-Identifier: MIT
+
+interface:
+  display_name: "Review Me"
+  short_description: "Design-first, implementation-last layered review from architecture and functional safety perspectives, one layer at a time"
+  default_prompt: "Use $review-me on this project or design. Skip concrete implementation details first: plan a progressive top-down review order and permitted inputs per layer from architecture and functional safety perspectives, review one layer at a time for design intent, boundary trade-offs, safety or risk invariants, hardcoding, dirty workarounds, dead elements, and architectural rot, confirm each layer before advancing, and inspect concrete details last."
