@@ -33,6 +33,7 @@ Replace `<skill-name>` with a skill directory name. For other agents, copy it to
 | [Technical documentation translation](skills/docs-translate-zh/README.md) | Full-article English-to-Chinese translation, bilingual terminology, review, and Sphinx publishing verification. |
 | [De-AI writing](skills/de-ai-writing/SKILL.md) | Mark and remove Chinese and English AI writing tics with table-driven rules, unlisted-repetition discovery, a claim diff that blocks paraphrase, and agent review. |
 | [Promo video](skills/promo-video/SKILL.md) | Frame-exact promo and comparison videos rendered from code and real data: a requirements discussion and creative brief, a fact-checked storyboard, a per-film motion plan composed from a GSAP transition and effect library, 1080p or 4K output, an original score in a style chosen with the requester (eleven styles rendered with Csound synths and SoundFont instruments) on a shared bar grid, picture and audio QA, covers, and a Process Mission watermark by default. |
+| [Review Me](skills/review-me/SKILL.md) | Design-first, code-last layered architecture and functional safety review: plans a top-down review order without reading code first, reviews one layer at a time for design intent, boundary trade-offs, safety invariants, hardcoding, dirty code, dead code, and architectural rot, confirms each layer before advancing, and inspects code details last. |
 
 ## Star History
 
