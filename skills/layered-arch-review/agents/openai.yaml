@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Process Mission
+# SPDX-License-Identifier: MIT
+
+interface:
+  display_name: "Layered Architecture Review"
+  short_description: "Design-first, code-last architecture review staged from top-level architecture and functional safety perspectives, one layer per round"
+  default_prompt: "Use $layered-arch-review on this project. Do not read implementation code first. Inspect only top-level project context, plan a design-first, implementation-last layered review order and rules arranged from both top-level architecture and functional safety perspectives, and confirm the charter with me before Layer 1. Discuss one layer per round in numbered questions with recommendations, auditing design intent, boundary trade-offs, functional safety alignment, hardcoding, dirty code, dead code, and architectural rot. Wait for my confirmation before advancing to each next layer, and inspect implementation code details last."
