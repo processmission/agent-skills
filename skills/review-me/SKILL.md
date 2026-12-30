@@ -14,13 +14,14 @@ Skip source code at first. Start from the current project's top-level context
 layered review order and ruleset from a top-level architecture perspective.
 Confirm the plan with the user before starting Layer 1.
 
-Work one layer at a time and wait for confirmation before moving on. At each
-layer, check:
+Work one layer at a time and wait for confirmation before moving on. If a lower
+layer contradicts an earlier layer, reopen that upper layer. At each layer,
+check:
 
 - Design intent and boundary trade-offs.
 - Hardcoding, dirty workarounds, dead code, and architectural rot.
 
 Park code-level details for the final layer. Explain concepts and findings in
-plain, everyday wording without complex vocabulary. Stay read-only unless the
+plain, everyday wording without unnecessary jargon. Stay read-only unless the
 user asks for edits afterward, and finish with prioritized findings ordered
 top-down.
